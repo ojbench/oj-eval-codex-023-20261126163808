@@ -1,5 +1,13 @@
 # Problem 023 - deque (John Class)
 
+## Implementation
+
+The solution is in `deque.hpp`. See [DESIGN.md](DESIGN.md) for the block
+splitting/merging strategy, complexity analysis, iterator behavior, and local
+test instructions. Blocks split at capacity `2B`, and interior blocks below
+`B/2` merge with or borrow from a neighbor. The block size adapts to the deque
+size with separated growth and shrink thresholds.
+
 **ACMOJ Problem ID**: 2642
 
 ## Table of Contents
